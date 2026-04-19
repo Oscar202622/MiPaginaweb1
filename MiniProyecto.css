@@ -1,0 +1,120 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #dbeafe, #f0f9ff);
+    padding: 20px;
+}
+
+/* CONTENEDOR */
+.contenedor1 {
+    background-color: #ffffff;
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(45deg, #ff7b00, #ffb347);
+    text-align: center;
+    padding: 25px;
+    border-radius: 20px;
+    margin-bottom: 20px;
+    color: white;
+}
+
+/* NAV */
+nav {
+    background-color: #22c55e;
+    padding: 15px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+nav ul {
+    list-style: none;
+}
+
+nav ul li {
+    display: inline-block;
+    margin: 0 10px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+/* EFECTO HOVER */
+nav ul li a:hover {
+    color: yellow;
+}
+
+/* SECTION */
+section {
+    background-color: #f472b6;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    margin-bottom: 20px;
+    color: white;
+}
+
+/* GALERÍA */
+img {
+    margin: 10px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+img:hover {
+    transform: scale(1.1);
+}
+
+/* BOTONES DESCARGA */
+a[download] {
+    display: inline-block;
+    margin: 10px;
+    padding: 10px 15px;
+    background-color: #2563eb;
+    color: white;
+    border-radius: 10px;
+    text-decoration: none;
+}
+
+a[download]:hover {
+    background-color: #1e40af;
+}
+
+/* FOOTER */
+footer {
+    background-color: #ff7b00;
+    text-align: center;
+    padding: 15px;
+    border-radius: 15px;
+    color: white;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    nav ul li {
+        display: block;
+        margin: 10px 0;
+    }
+
+    img {
+        width: 90%;
+    }
+}
